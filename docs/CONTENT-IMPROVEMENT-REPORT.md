@@ -29,7 +29,7 @@ Links: in-content internal links out / in (counted from the built HTML; every pa
 | Complaints | 514 | Generic checklist | Added "if something goes wrong" resolution table | 629 | forbidden china wealth complaints | Trust | 5 / 4 | Adequate; overlap risk with Legit |
 | FAQ | 514 | 13 answers, none about the refund-window gap or research | Added 2 genuine questions: refund after 60 days; research behind the audio | 609 | forbidden china wealth faq | Q&A | 5 / 8 | Good |
 | Story fact-check | 489 | Only five claims checked | Added table of further claims (Deng 1978, Mao-era "ban", signals routing, NDA, file name) with checkability | 650 | (none evidenced) | Fact check | 4 / 3 | Good, low priority |
-| Home | 593 | none significant | none | 592 | (brand) | Navigational | 7 / 16 | Short by design |
+| Home | 593 | Owner feedback: too thin. It described the site (what it is, how we keep it honest, who it is for) and gave a searcher no product facts or findings | Rebuilt: short answer, facts-at-a-glance table, six numbered findings, claim-vs-check table, common-question cards, method, reader paths | 1,091 | (brand / product research summary) | Navigational and informational | 14 / 16 | Much stronger; overlaps the hub at summary level, linked rather than duplicated |
 | About, Contact | 161 / 102 | Placeholder text | Set to `noindex`; removed from the sitemap until real details are supplied | 161 / 102 | n/a | n/a | 4 / 0 and 2 / 2 | Blocked on the owner |
 
 ## Consolidations (earlier in the day, still in force)

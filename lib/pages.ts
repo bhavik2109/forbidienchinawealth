@@ -41,31 +41,63 @@ export const pages: PageData[] = [
       "forbidden-china-wealth-faq",
     ],
     body: `
-<h2>What this site is</h2>
-<p>This is an independent affiliate publication. If you buy through our links we may earn a commission at no extra cost to you, which is a reason to read our work critically. We are not the creator or owner of Forbidden China Wealth. Our aim is to give you checked facts and plain limits so you can decide for yourself, including deciding not to buy.</p>
+<h2>The short answer</h2>
+<p>Forbidden China Wealth is a digital audio track of about five minutes, sold with three bonus guides, that the seller says helps you attract money and opportunities. As far as the seller's own pages show, it is a real, refundable product sold through ClickBank at a listed price of $39. The claims about money are a different matter: nothing we could check supports them, and the story behind the product cannot be verified. It is not an investment, trading or cryptocurrency product.</p>
 ${NOTE}
-<h2>The product in three sentences</h2>
-<p>The seller describes Forbidden China Wealth as a digital audio track you play for about five minutes a day, for 30 days, with headphones. The sales letter says the sound helps you attract money and opportunities, and links this to a story about a secret signal and China's economic rise. The seller lists the price as $39 and promises a 365-day refund; the money claims and the story are not independently supported.</p>
-<h2>Where to start</h2>
-<div class="cards">
-  <a class="card" href="/forbidden-china-wealth"><h3>Product overview</h3><p>What it is, what you receive, how it is marketed and where the limits are.</p></a>
-  <a class="card" href="/forbidden-china-wealth-review"><h3>Full review</h3><p>Verified facts next to seller claims, strengths, concerns and our assessment.</p></a>
-  <a class="card" href="/is-forbidden-china-wealth-legit"><h3>Is it legit?</h3><p>The sale and refund versus the money claims: two different questions.</p></a>
-  <a class="card" href="/how-does-forbidden-china-wealth-work"><h3>How it works</h3><p>The seller's explanation, what is unproven, and a fair way to test it.</p></a>
-  <a class="card" href="/forbidden-china-wealth-price"><h3>Price and refund</h3><p>Dated price, bonuses, upsells and refund wording to check at checkout.</p></a>
-  <a class="card" href="/forbidden-china-wealth-faq"><h3>FAQ</h3><p>Short answers: investment? crypto? free download? beginners?</p></a>
-</div>
+<h2>The facts at a glance</h2>
+<table>
+<thead><tr><th>Question</th><th>What we found</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>What do you get?</td><td>One audio track (about 5 minutes, played daily for 30 days) and three bonus guides, delivered by email</td><td>Seller claim</td></tr>
+<tr><td>What does it cost?</td><td>$39 listed on 18 November 2026; extra offers (a $9 bump, a $69 upsell, a $29 downsell) are described on the seller's affiliate page</td><td>Shown on the seller's pages</td></tr>
+<tr><td>Can you get your money back?</td><td>The seller promises 365 days by email; ClickBank's own refund tool usually covers 60 days</td><td>Seller claim; see the refund route</td></tr>
+<tr><td>Does it work?</td><td>No independent evidence that any audio produces money or opportunities</td><td>Unsupported</td></tr>
+<tr><td>Who is behind it?</td><td>The sales pages show a copyright line; the affiliate page names "Golden Publishing"</td><td>Thin</td></tr>
+<tr><td>Did we test it?</td><td>No. We read the seller's pages and independent research</td><td>Stated openly</td></tr>
+</tbody>
+</table>
+<h2>What we found</h2>
+<ol>
+<li><strong>The reference prices do not agree.</strong> The offer box shows $197 and $97 struck through, the text says $49, and a pop-up offers $29. Only the $39 at checkout matters. See <a href="/forbidden-china-wealth-price">price and bonuses</a>.</li>
+<li><strong>The bonus value does not add up.</strong> The three bonuses are listed at $39, $69 and $49 (a total of $157), under a banner reading "$399.50".</li>
+<li><strong>The refund has two routes.</strong> The seller promises 365 days. ClickBank's help pages say most products have a 60-day self-service period, after which you email the seller. Deciding at day 30 keeps you in the easier window. See <a href="/forbidden-china-wealth-price#refund">the refund section</a>.</li>
+<li><strong>The social proof conflicts.</strong> The text letter says "36,977+ verified customers"; the video page says "Based On 3,977 Reviews". Testimonials are first names with round figures, and some photos come from an earlier "beta-tester batch".</li>
+<li><strong>The mechanism is unmeasured.</strong> The letter says the audio layers alpha, gamma and theta frequencies but gives no measurement. Independent research on brainwave-style audio shows small-to-medium effects on anxiety and mixed results for memory and attention, and nothing about income. See <a href="/how-does-forbidden-china-wealth-work">how it works</a>.</li>
+<li><strong>The origin story cannot be checked.</strong> A narrator, an alias for a tycoon and an offshore cable: none has a verifiable source. See <a href="/forbidden-china-wealth-frequency-explained">the story fact-check</a>.</li>
+</ol>
 <!--CTA-->
-<h2>How we keep this honest</h2>
-<ul>
-<li>Every seller-side fact carries a check date. Prices and terms change, so confirm at checkout.</li>
-<li>Seller claims are labelled as seller claims. We do not repeat the sales letter's story as history.</li>
-<li>We do not invent reviews, test results or personal experience.</li>
-<li>Our method is in the <a href="/editorial-policy">editorial policy</a>.</li>
-</ul>
+<h2>Seller claim, or something we could check?</h2>
+<table>
+<thead><tr><th>Statement</th><th>Could we check it?</th></tr></thead>
+<tbody>
+<tr><td>"Money appears within days"</td><td>No evidence offered; no earnings disclaimer on the pages we read</td></tr>
+<tr><td>"Science-backed frequency"</td><td>No study or researcher is named</td></tr>
+<tr><td>"The same frequency behind China's economic rise"</td><td>Conflicts with mainstream explanations of China's growth</td></tr>
+<tr><td>"365-day guarantee"</td><td>Stated by the seller; no email address or process on the sales pages</td></tr>
+<tr><td>"$39 today"</td><td>Shown on the page; confirm at checkout</td></tr>
+<tr><td>"3 bonuses"</td><td>Three titles are listed; their file format is not stated</td></tr>
+</tbody>
+</table>
+<h2>Questions people ask first</h2>
+<div class="cards">
+  <a class="card" href="/is-forbidden-china-wealth-legit"><h3>Is it a scam?</h3><p>We found no evidence of non-delivery or refused refunds, and no support for the money claims. Read the two-question breakdown.</p></a>
+  <a class="card" href="/forbidden-china-wealth-faq"><h3>Is it an investment?</h3><p>No. It is a manifestation-style audio, not financial advice or an investment product.</p></a>
+  <a class="card" href="/forbidden-china-wealth-price"><h3>What will I really pay?</h3><p>$39 listed, plus any add-ons you accept. Costs, bonuses and the refund route are set out with dates.</p></a>
+  <a class="card" href="/forbidden-china-wealth-complaints"><h3>What could go wrong?</h3><p>A buyer-concerns guide and what to do if a refund is refused or a charge is unexpected.</p></a>
+  <a class="card" href="/forbidden-china-wealth-review"><h3>Is it worth trying?</h3><p>Our full review: how the pitch is built, what the testimonials say, and a buyer checklist.</p></a>
+  <a class="card" href="/forbidden-china-wealth-benefits"><h3>What might it do for me?</h3><p>Realistic, personal benefits of a short daily routine versus the claims about money.</p></a>
+</div>
+<h2>How we researched this</h2>
+<p>We read the seller's text sales letter, video sales page and affiliate page on ${VERIFIED_ON}, checked search results and autocomplete, looked at the few independent pages about the product, and read the processor's refund documentation and published research on brainwave-style audio and manifestation beliefs. Every seller-side fact carries a check date because prices and terms change. Our method is in the <a href="/editorial-policy">editorial policy</a>, and every source is listed in the page evidence.</p>
+<p>This is an independent affiliate publication. If you buy through our links we may earn a commission at no extra cost to you, which is a reason to read our work critically. We are not the creator or owner of Forbidden China Wealth, and we are open about not having bought or heard it.</p>
 ${CLAIMS}
-<h2>Who this research is for</h2>
-<p>It is for people who searched the product name and want checked information before visiting the seller's page. If you want an investment product, a business plan or something with proven financial results, this is not it, and we say so plainly on every page.</p>
+<h2>Who should read what</h2>
+<ul>
+<li><strong>Just curious what it is:</strong> start with the <a href="/forbidden-china-wealth">product overview</a>.</li>
+<li><strong>Deciding whether to buy:</strong> read the <a href="/forbidden-china-wealth-review">review</a> and the <a href="/forbidden-china-wealth-price">price and refund page</a>.</li>
+<li><strong>Worried about trust:</strong> <a href="/is-forbidden-china-wealth-legit">is it legit</a> and <a href="/forbidden-china-wealth-complaints">what to check</a>.</li>
+<li><strong>Skeptical of the science:</strong> <a href="/how-does-forbidden-china-wealth-work">how it works</a> and the <a href="/forbidden-china-wealth-frequency-explained">story fact-check</a>.</li>
+</ul>
 `,
   },
 

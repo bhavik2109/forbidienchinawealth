@@ -403,11 +403,11 @@
  ],
  "perf": {
   "/": {
-   "lcp_ms": 360,
+   "lcp_ms": 688,
    "cls": 0,
-   "fcp_ms": 360,
+   "fcp_ms": 688,
    "bytes_by_type_decoded": {
-    "document": 36368,
+    "document": 48855,
     "stylesheet": 26476,
     "script": 466160,
     "font": 86224
@@ -415,21 +415,21 @@
    "requests": 10
   },
   "/forbidden-china-wealth-review": {
-   "lcp_ms": 280,
+   "lcp_ms": 496,
    "cls": 0,
-   "fcp_ms": 280,
+   "fcp_ms": 496,
    "bytes_by_type_decoded": {
     "document": 70143,
     "stylesheet": 26476,
-    "font": 86224,
-    "script": 466160
+    "script": 466160,
+    "font": 86224
    },
    "requests": 10
   },
   "/forbidden-china-wealth-price": {
-   "lcp_ms": 424,
+   "lcp_ms": 420,
    "cls": 0,
-   "fcp_ms": 424,
+   "fcp_ms": 420,
    "bytes_by_type_decoded": {
     "document": 43782,
     "stylesheet": 26476,

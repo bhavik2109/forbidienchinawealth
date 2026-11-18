@@ -6,9 +6,22 @@
   "h1Px": 26.4,
   "h1Height": 101,
   "h2Px": 22.4,
-  "textUnder13px": 0,
+  "textUnder13px": 5,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 284,
+    "cw": 284,
+    "w": 284,
+    "display": "block"
+   },
+   {
+    "sw": 284,
+    "cw": 284,
+    "w": 284,
+    "display": "block"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -17,7 +30,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 5895,
+  "docHeight": 9818,
   "errors": []
  },
  "320x700 /forbidden-china-wealth": {
@@ -500,9 +513,22 @@
   "h1Px": 26.4,
   "h1Height": 67,
   "h2Px": 22.44,
-  "textUnder13px": 0,
+  "textUnder13px": 5,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 324,
+    "cw": 324,
+    "w": 324,
+    "display": "block"
+   },
+   {
+    "sw": 324,
+    "cw": 324,
+    "w": 324,
+    "display": "block"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -511,7 +537,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 5491,
+  "docHeight": 9222,
   "errors": []
  },
  "360x800 /forbidden-china-wealth": {
@@ -996,7 +1022,20 @@
   "h2Px": 22.71,
   "textUnder13px": 0,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 354,
+    "cw": 354,
+    "w": 354,
+    "display": "block"
+   },
+   {
+    "sw": 354,
+    "cw": 354,
+    "w": 354,
+    "display": "block"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -1005,7 +1044,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 5282,
+  "docHeight": 8898,
   "errors": []
  },
  "390x844 /forbidden-china-wealth": {
@@ -1490,7 +1529,20 @@
   "h2Px": 23.07,
   "textUnder13px": 0,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 394,
+    "cw": 394,
+    "w": 394,
+    "display": "block"
+   },
+   {
+    "sw": 394,
+    "cw": 394,
+    "w": 394,
+    "display": "block"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -1499,7 +1551,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 5136,
+  "docHeight": 8600,
   "errors": []
  },
  "430x932 /forbidden-china-wealth": {
@@ -1984,7 +2036,20 @@
   "h2Px": 26.112,
   "textUnder13px": 0,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 724,
+    "cw": 724,
+    "w": 724,
+    "display": "table"
+   },
+   {
+    "sw": 724,
+    "cw": 724,
+    "w": 724,
+    "display": "table"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -1993,7 +2058,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 3780,
+  "docHeight": 5624,
   "errors": []
  },
  "768x1024 /forbidden-china-wealth": {
@@ -2478,7 +2543,20 @@
   "h2Px": 28.416,
   "textUnder13px": 0,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 736,
+    "cw": 736,
+    "w": 736,
+    "display": "table"
+   },
+   {
+    "sw": 736,
+    "cw": 736,
+    "w": 736,
+    "display": "table"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -2487,7 +2565,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 4186,
+  "docHeight": 6186,
   "errors": []
  },
  "1024x768 /forbidden-china-wealth": {
@@ -2972,7 +3050,20 @@
   "h2Px": 30,
   "textUnder13px": 0,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 736,
+    "cw": 736,
+    "w": 736,
+    "display": "table"
+   },
+   {
+    "sw": 736,
+    "cw": 736,
+    "w": 736,
+    "display": "table"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -2981,7 +3072,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 4288,
+  "docHeight": 6552,
   "errors": []
  },
  "1366x768 /forbidden-china-wealth": {
@@ -3466,7 +3557,20 @@
   "h2Px": 30,
   "textUnder13px": 0,
   "smallTapTargets": [],
-  "tables": [],
+  "tables": [
+   {
+    "sw": 736,
+    "cw": 736,
+    "w": 736,
+    "display": "table"
+   },
+   {
+    "sw": 736,
+    "cw": 736,
+    "w": 736,
+    "display": "table"
+   }
+  ],
   "tablesScrolling": 0,
   "ctaCount": 3,
   "ctaBadHref": 0,
@@ -3475,7 +3579,7 @@
   "imgBroken": 0,
   "imgNoDims": 0,
   "ctaInFirstScreen": true,
-  "docHeight": 4288,
+  "docHeight": 6552,
   "errors": []
  },
  "1440x1000 /forbidden-china-wealth": {

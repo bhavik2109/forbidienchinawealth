@@ -4,7 +4,7 @@ State on **2026-11-18** after the content improvements. Word counts are main-con
 
 | URL | Primary Keyword | Search Intent | Unique Purpose | Supporting Pages | Words | Status |
 |---|---|---|---|---|---:|---|
-| `/` | (publication / brand) | Navigational | Introduces the independent publication, method and guides | all guides | 592 | APPROVE (hub; short by design) |
+| `/` | (publication / brand) | Navigational | Research summary: short answer, facts-at-a-glance table, six findings, claim-vs-check table, common questions, method, reader paths | all guides | 1,091 | APPROVE (rebuilt after feedback that the first version was thin: it described the site, not the product) |
 | `/forbidden-china-wealth` | forbidden china wealth | Informational | Product entity hub: what it is, purchase-to-decision timeline, glossary, what is unverified | review, legit, how-it-works, price, benefits, complaints, faq | 986 | IMPROVE (below 1,800 target; limited by what can be verified without using the product) |
 | `/forbidden-china-wealth-review` | forbidden china wealth review | Commercial investigation | Full evaluation: facts vs claims, how the pitch is built, testimonial analysis, add-on costs, decision checklist | hub, price, complaints, how-it-works, benefits, faq | 1,939 | APPROVE (below 2,500; no first-hand testing, so no padding) |
 | `/is-forbidden-china-wealth-legit` | is forbidden china wealth legit | Trust | Two questions: real/refundable vs claims true; checks performed; refund reality; what would change the view | complaints, price, faq | 942 | APPROVE |

@@ -17,7 +17,7 @@ Decisions: APPROVE, IMPROVE, CONSOLIDATE, NOINDEX TEMPORARILY, DO NOT PUBLISH.
 | Complaints | 7 | 6 | 8 | 5 | 6 | 7 | 5 | 8 | 8 | 6.5 | Overlaps Legit | IMPROVE |
 | FAQ | 8 | 6 | 8 | 6 | 7 | 8 | 6 | 8 | 9 | 7.3 | None (answers are short by design) | APPROVE |
 | Story fact-check | 6 | 8 | 8 | 6 | 6 | 6 | 9 | 6 | 8 | 7.0 | No evidence of search demand | APPROVE (low priority) |
-| Home | 7 | 5 | 8 | 4 | 5 | 6 | 6 | 9 | 8 | 6.4 | Short by design | APPROVE |
+| Home | 8 | 6 | 8 | 6 | 6 | 8 | 6 | 9 | 8 | 7.2 | Summarises content found on deeper pages (by design, with links); keep watching overlap with the hub | APPROVE (rebuilt; was 6.4 and too thin) |
 | About / Contact | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | Placeholders | NOINDEX TEMPORARILY (enforced in code) |
 | Disclosure, editorial policy, disclaimer, privacy, terms | n/a | | | | | | | | | | None | APPROVE |
 
