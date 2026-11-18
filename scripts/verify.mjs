@@ -17,6 +17,7 @@ const descs = new Map();
 let affiliateLinks = 0;
 let placeholderPages = [];
 let pageCount = 0;
+const noindexPages = new Set();
 
 const resolves = (href) => {
   const p = href.split("#")[0].split("?")[0];
@@ -44,7 +45,9 @@ for (const f of htmlFiles) {
       const expect = slug ? `${SITE}/${slug}` : SITE;
       if (canon !== expect) fail(`${f}: canonical ${canon} != ${expect}`);
     }
-    if (/<meta name="robots" content="[^"]*noindex/.test(html)) fail(`${f}: unexpected noindex`);
+    const isNoindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+    if (isNoindex && !/\[PLACEHOLDER/.test(html)) fail(`${f}: unexpected noindex`);
+    if (isNoindex) noindexPages.add(f);
     if (title) titles.set(title, [...(titles.get(title) || []), f]);
     if (desc) descs.set(desc, [...(descs.get(desc) || []), f]);
     if (title && title.length > 70) warn(`${f}: title ${title.length} chars (>70)`);
@@ -97,7 +100,7 @@ if (!existsSync(join(OUT, "sitemap.xml"))) fail("missing sitemap.xml");
 else {
   const sm = readFileSync(join(OUT, "sitemap.xml"), "utf8");
   const locs = [...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-  const expected = htmlFiles.filter((f) => f !== "404.html").map((f) => (f === "index.html" ? SITE : `${SITE}/${f.replace(/\.html$/, "")}`));
+  const expected = htmlFiles.filter((f) => f !== "404.html" && !noindexPages.has(f)).map((f) => (f === "index.html" ? SITE : `${SITE}/${f.replace(/\.html$/, "")}`));
   for (const e of expected) if (!locs.includes(e)) fail(`sitemap missing ${e}`);
   for (const l of locs) {
     if (!l.startsWith(SITE)) fail(`sitemap URL on wrong host: ${l}`);

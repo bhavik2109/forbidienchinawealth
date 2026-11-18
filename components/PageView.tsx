@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import { pageBySlug, type PageData } from "@/lib/pages";
 import { schemaFor, urlFor } from "@/lib/jsonld";
@@ -21,8 +22,28 @@ export function metaFor(p: PageData): Metadata {
       images: [{ url: `${SITE_URL}/images/og-image.png`, width: 1200, height: 630, alt: "Forbidden China Wealth independent research" }],
     },
     twitter: { card: "summary_large_image", title: p.title, description: p.description, images: [`${SITE_URL}/images/og-image.png`] },
-    robots: { index: true, follow: true },
+    robots: p.noindex ? { index: false, follow: true } : { index: true, follow: true },
   };
+}
+
+const strip = (s: string) => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+
+/** Adds data-label to <td> cells of tables that have a <thead>, so phones can show them as labelled cards. */
+function labelTables(html: string): string {
+  return html.replace(/<table>([\s\S]*?)<\/table>/g, (m, inner: string) => {
+    const th = /<thead>([\s\S]*?)<\/thead>/.exec(inner);
+    if (!th) return m;
+    const labels = [...th[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((x) => strip(x[1]));
+    return m.replace(/<tr>([\s\S]*?)<\/tr>/g, (row) => {
+      if (/<th(?![^>]*scope="row")[^>]*>/.test(row)) return row; // header row
+      let i = -1;
+      return row.replace(/<t([dh])([^>]*)>/g, (c, t: string, a: string) => {
+        i++;
+        return t === "d" && labels[i] ? `<td data-label="${esc(labels[i])}"${a}>` : c;
+      });
+    });
+  });
 }
 
 function Faqs({ p }: { p: PageData }) {
@@ -40,13 +61,99 @@ function Faqs({ p }: { p: PageData }) {
   );
 }
 
+function Hero({ p, source }: { p: PageData; source: string }) {
+  const isHome = p.slug === "";
+  return (
+    <section className="hero">
+      <div className={isHome ? "wrap" : "measure"} style={isHome ? undefined : { maxWidth: 900 }}>
+        {isHome ? (
+          <div className="hero-grid">
+            <div className="hero-copy">
+              <span className="eyebrow">{p.eyebrow}</span>
+              <h1>{p.h1}</h1>
+              <p className="lede">{p.lede}</p>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row" style={{ alignItems: "flex-start" }}>
+                <a href="/forbidden-china-wealth-review" className="btn-cta">
+                  Read our complete review
+                </a>
+                <CtaLink location="hero" source={source} label="Explore the official program" className="btn-ghost" />
+              </div>
+              <p className="meta" style={{ textAlign: "left" }}>
+                The second button is an affiliate link to the seller&apos;s own website.
+              </p>
+            </div>
+            <div
+              className="hero-art"
+              role="img"
+              aria-label="Illustration of a sound wave passing through headphones with gold coins, representing an audio wealth-mindset program"
+            />
+          </div>
+        ) : (
+          <>
+            <nav aria-label="Breadcrumb" className="crumbs">
+              <a href="/">Home</a> / <span aria-current="page">{p.crumb}</span>
+            </nav>
+            <span className="eyebrow">{p.eyebrow}</span>
+            <h1>{p.h1}</h1>
+            <p className="lede">{p.lede}</p>
+            {p.kind === "content" && (
+              <p className="meta">Seller facts checked {VERIFIED_ON}. Affiliate disclosure at the top of the page and beside each button.</p>
+            )}
+          </>
+        )}
+      </div>
+    </section>
+  );
+}
+
 export function PageView({ p }: { p: PageData }) {
   const source = p.slug || "home";
-  const segments = p.body.split(/(<!--CTA-->|<!--FAQ-->)/);
+  const related = (p.related ?? []).map((s) => pageBySlug(s)).filter(Boolean) as PageData[];
+
+  // Split the body into sections at each <h2>, alternating white and cream like the vendor pages.
+  const blocks: ReactNode[][] = [[]];
+  const cur = () => blocks[blocks.length - 1];
+  const next = () => {
+    if (cur().length) blocks.push([]);
+  };
   let ctaIndex = 0;
   let faqPlaced = false;
-  const isHome = p.slug === "";
-  const related = (p.related ?? []).map((s) => pageBySlug(s)).filter(Boolean) as PageData[];
+  p.body.split(/(<!--CTA-->|<!--FAQ-->)/).forEach((seg, i) => {
+    if (seg === "<!--CTA-->") {
+      cur().push(<CtaBox key={`c${i}`} source={source} index={++ctaIndex} />);
+    } else if (seg === "<!--FAQ-->") {
+      faqPlaced = true;
+      next();
+      cur().push(<Faqs key={`f${i}`} p={p} />);
+    } else {
+      labelTables(seg)
+        .split(/(?=<h2[\s>])/)
+        .filter((x) => x.trim())
+        .forEach((piece, j) => {
+          if (piece.startsWith("<h2")) next();
+          cur().push(<div key={`h${i}-${j}`} dangerouslySetInnerHTML={{ __html: piece }} />);
+        });
+    }
+  });
+  if (!faqPlaced && p.faqs?.length) {
+    next();
+    cur().push(<Faqs key="faq-end" p={p} />);
+  }
+  if (related.length) {
+    next();
+    cur().push(
+      <section key="rel" aria-labelledby="rel-h">
+        <h2 id="rel-h">Related reading</h2>
+        <ul>
+          {related.map((r) => (
+            <li key={r.slug}>
+              <a href={`/${r.slug}`}>{r.h1}</a>
+            </li>
+          ))}
+        </ul>
+      </section>,
+    );
+  }
 
   return (
     <>
@@ -54,69 +161,16 @@ export function PageView({ p }: { p: PageData }) {
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
       ))}
       <main id="main">
-        {isHome ? (
-          <section className="bg-navy text-white">
-            <div className="wrap grid items-center gap-8 py-12 md:grid-cols-2 md:py-16">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-widest text-gold-light">{p.eyebrow}</p>
-                <h1 className="mt-3 !text-white text-4xl md:text-5xl">{p.h1}</h1>
-                <p className="mt-4 text-lg text-slate-200">{p.lede}</p>
-                <div className="mt-6 flex flex-wrap gap-3">
-                  <a href="/forbidden-china-wealth-review" className="btn-cta">
-                    Read our complete review
-                  </a>
-                  <CtaLink location="hero" source={source} label="Explore Forbidden China Wealth" className="btn-ghost !border-gold-light !text-gold-light hover:!bg-gold-light hover:!text-navy" />
-                </div>
-                <p className="mt-3 text-xs text-slate-300">The second button is an affiliate link to the seller&apos;s own website.</p>
-              </div>
-              <div>
-                <img src="/images/hero.svg" alt="Illustration of a sound wave passing through headphones with gold coins, representing an audio wealth-mindset program" width={851} height={498} className="w-full rounded-2xl shadow-2xl" fetchPriority="high" />
-              </div>
-            </div>
-          </section>
-        ) : (
-          <section className="border-b border-line bg-white">
-            <div className="narrow py-8 md:py-10">
-              <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
-                <a href="/">Home</a> / <span aria-current="page">{p.crumb}</span>
-              </nav>
-              <p className="text-sm font-semibold uppercase tracking-widest text-gold-deep">{p.eyebrow}</p>
-              <h1 className="mt-2 text-3xl md:text-4xl">{p.h1}</h1>
-              <p className="mt-3 text-lg text-muted">{p.lede}</p>
-              {p.kind === "content" && (
-                <p className="mt-3 text-xs text-muted">
-                  Seller facts checked {VERIFIED_ON}. {p.slug !== "forbidden-china-wealth-faq" ? "Affiliate disclosure at the top of this page and beside each button." : ""}
-                </p>
-              )}
-            </div>
-          </section>
-        )}
-        <div className={`${isHome ? "wrap" : "narrow"} prose py-10`}>
-          {segments.map((seg, i) => {
-            if (seg === "<!--CTA-->") return <CtaBox key={i} source={source} index={++ctaIndex} />;
-            if (seg === "<!--FAQ-->") {
-              faqPlaced = true;
-              return <Faqs key={i} p={p} />;
-            }
-            return <div key={i} dangerouslySetInnerHTML={{ __html: seg }} />;
-          })}
-          {!faqPlaced && <Faqs p={p} />}
-          {related.length > 0 && (
-            <section aria-labelledby="rel-h" className="mt-10">
-              <h2 id="rel-h">Related reading</h2>
-              <ul>
-                {related.map((r) => (
-                  <li key={r.slug}>
-                    <a href={`/${r.slug}`}>{r.h1}</a>
-                  </li>
-                ))}
-              </ul>
+        <Hero p={p} source={source} />
+        {blocks
+          .filter((b) => b.length)
+          .map((b, i) => (
+            <section key={i} className={`sec ${i % 2 === 0 ? "sec-white" : "sec-cream"}`}>
+              <div className="measure prose">{b}</div>
             </section>
-          )}
-        </div>
+          ))}
       </main>
       <StickyCta source={source} />
     </>
   );
 }
-

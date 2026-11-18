@@ -7,5 +7,5 @@ export const dynamic = "force-static";
 
 // Only canonical, indexable URLs. Google ignores priority/changefreq, so they are omitted.
 export default function sitemap(): MetadataRoute.Sitemap {
-  return pages.map((p) => ({ url: urlFor(p.slug), lastModified: PUBLISHED_ON }));
+  return pages.filter((p) => !p.noindex).map((p) => ({ url: urlFor(p.slug), lastModified: PUBLISHED_ON }));
 }

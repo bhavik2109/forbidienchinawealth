@@ -10,6 +10,7 @@ export type PageData = {
   lede: string;
   crumb: string;
   kind: "content" | "legal";
+  noindex?: boolean; // keep out of search until placeholder text is replaced
   body: string; // trusted static HTML; <!--CTA--> marks a call-to-action box
   faqs?: Faq[];
   related?: string[];
@@ -108,6 +109,25 @@ ${NOTE}
 <h2>How the seller says it works</h2>
 <p>The sales letter calls the track a "Hyper-Attraction Frequency" and says it layers alpha, gamma and theta frequencies. It also tells a story in which a narrator named Leo Brandt, working for an unnamed tycoon called Mr. Xing, finds a recording connected to China's economic rise. The seller claims results can begin from the first listen. None of this is supported by a named study or a verifiable source. We explain what is known and unknown in <a href="/how-does-forbidden-china-wealth-work">how it works</a> and <a href="/forbidden-china-wealth-frequency-explained">the story fact-check</a>.</p>
 <!--CTA-->
+<h2>What happens from purchase to decision</h2>
+<ol>
+<li><strong>Checkout.</strong> You are sent to a ClickBank-hosted order page. Read every offer screen; extra offers may be added to the $39 item.</li>
+<li><strong>Delivery.</strong> The seller says the audio and bonuses arrive by email. We have not bought it, so we cannot describe the delivery email or the file type.</li>
+<li><strong>The routine.</strong> One listen a day for about five minutes, with headphones, for 30 days.</li>
+<li><strong>Your checkpoint.</strong> Around day 30, compare your notes with your starting point (see <a href="/how-does-forbidden-china-wealth-work">how to test it fairly</a>).</li>
+<li><strong>Keep or refund.</strong> If nothing clear changed, request a refund while you are still in the easier window (see <a href="/forbidden-china-wealth-price#refund">refund details</a>).</li>
+</ol>
+<h2>Terms you will meet</h2>
+<table>
+<thead><tr><th>Term</th><th>Meaning here</th></tr></thead>
+<tbody>
+<tr><td>"Frequency"</td><td>The seller's word for the audio's effect. It gives no hertz value or measurement</td></tr>
+<tr><td>Manifestation</td><td>The belief that focused thought or ritual brings desired outcomes. Research on the belief is covered in <a href="/forbidden-china-wealth-benefits">benefits</a></td></tr>
+<tr><td>ClickBank</td><td>The marketplace that processes the payment and refund requests</td></tr>
+<tr><td>Order bump / upsell / downsell</td><td>Extra offers shown during or after checkout. The seller's affiliate page says this product has them</td></tr>
+<tr><td>Affiliate link</td><td>The tracked link on this site that may earn us a commission</td></tr>
+</tbody>
+</table>
 <h2>What is not verified</h2>
 <ul>
 <li>That any audio produces money, opportunities or "financial breakthroughs".</li>
@@ -187,6 +207,49 @@ ${NOTE}
 <tr><td>Payment</td><td>ClickBank checkout</td><td>Shown on page</td></tr>
 </tbody>
 </table>
+<h2>How the sales letter is built</h2>
+<p>Understanding how the pitch is constructed helps you separate what you are being told from what you are being shown. The text sales letter follows a familiar direct-response sequence. Each stage does a job, and each has something you can check.</p>
+<table>
+<thead><tr><th>Stage</th><th>What the letter does</th><th>What you can check</th></tr></thead>
+<tbody>
+<tr><td>Hook</td><td>Opens with luxury-store shoppers and a "forbidden secret" that makes "money stop running from you"</td><td>Nothing in the hook is sourced; it is framing, not evidence</td></tr>
+<tr><td>Origin story</td><td>A narrator, Leo Brandt, a Beijing telecom career, an unnamed tycoon "Mr. Xing", an offshore cable and a recording</td><td>No document, photo with a verifiable source, company or date. The tycoon is an alias</td></tr>
+<tr><td>Mechanism</td><td>Says the audio layers alpha, gamma and theta frequencies and calls it a "Hyper-Attraction Frequency"</td><td>No measurement, no study, no sample. See <a href="/how-does-forbidden-china-wealth-work">how it works</a></td></tr>
+<tr><td>Social proof</td><td>"4.9", "36,977+ verified customers", press logos, named testimonials</td><td>The video page says "3,977 Reviews". Press logos are an image with no links</td></tr>
+<tr><td>Offer</td><td>$197 and $97 shown struck through, then $39; three bonuses at "$399.50"</td><td>The bonuses' own prices total $157. See <a href="/forbidden-china-wealth-price">price</a></td></tr>
+<tr><td>Guarantee</td><td>365 days; refund if you do not feel "even the smallest financial breakthrough"</td><td>No email address or process on the pages we read. See <a href="/forbidden-china-wealth-price#refund">refund</a></td></tr>
+<tr><td>Urgency and fear</td><td>"This page may not be here tomorrow"; a "scarcity frequency" that your children inherit</td><td>The product is sold openly and through affiliates. The inheritance claim has no support</td></tr>
+<tr><td>Close</td><td>"Option 1: ignore everything" versus "Option 2: say maybe", recommended</td><td>A framing device: the real options include "not now" and "not at all"</td></tr>
+</tbody>
+</table>
+<p>None of these techniques is unusual in this category, and none proves the product is bad. They do mean the letter is better treated as an advertisement than as documentation.</p>
+<h2>What the testimonials contain</h2>
+<p>The letter and the video page show many testimonials. We cannot verify any of them, but we can read what they claim. Almost every one describes an ordinary event that has other likely explanations.</p>
+<table>
+<thead><tr><th>Testimonial (as shown)</th><th>Claim</th><th>Ordinary explanations to consider</th></tr></thead>
+<tbody>
+<tr><td>Ethan</td><td>A silent client approved a $4,850 project</td><td>Clients return after delays all the time</td></tr>
+<tr><td>Lily</td><td>$1,276 payroll correction after an internal review</td><td>An administrative error being fixed</td></tr>
+<tr><td>Jenna</td><td>$2,340 state assistance she had overlooked</td><td>An eligibility result, not new money</td></tr>
+<tr><td>Carlos</td><td>$312 in tips in one week</td><td>Tips vary week to week</td></tr>
+<tr><td>Victor</td><td>$2,185 advance from a former client</td><td>A paused contract restarting</td></tr>
+<tr><td>Ten carousel entries (first name, initial, location)</td><td>A $2,100 monthly raise, a $48,000 contract, a $36,000 commission, an $8,742 insurance refund, about $310,000 in projected revenue, sales rising from $400 to $6,200 a week</td><td>Unverifiable; no dates, employers or proof; some figures are "projected"</td></tr>
+</tbody>
+</table>
+<p>Two further points matter. First, the fine print says some photos come from an "early beta-tester batch" when a physical copy was briefly shipped, while the product is now digital. Second, regulators expect that when a testimonial implies a typical result, the seller can substantiate that result; a line such as "individual results may vary" does not change that. The letter we reviewed shows no disclaimer of any kind. See the FTC's <a href="https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" rel="nofollow noopener" target="_blank">endorsement guidance</a>.</p>
+<!--CTA-->
+<h2>Cost and what else you may be offered</h2>
+<p>The listed price is $39. The seller's public affiliate page describes the funnel as a front-end offer, a $29 downsell, a $9 order bump, an upsell at $69 with its own downsell, and two further upsells whose prices are not shown on any page we read. The text letter also shows a pop-up offering the product at $29. So the total you pay depends on what you accept on later screens. Decline anything you did not come to buy, and check the receipt before you leave the checkout.</p>
+<h2>Buyer decision checklist</h2>
+<p>If you are still considering it, these questions are more useful than any verdict of ours.</p>
+<ol>
+<li>Could I lose $39 (plus any add-ons) without it affecting my bills? If not, do not buy.</li>
+<li>Am I prepared to treat 30 days of listening as an experiment, with a written starting point?</li>
+<li>Have I saved the receipt, the guarantee text and the date?</li>
+<li>Do I know how to claim a refund through the processor in the first 60 days? (See <a href="/forbidden-china-wealth-price#refund">the refund section</a>.)</li>
+<li>Will I decline every upsell I did not plan to buy?</li>
+<li>Would I be tempted to change a financial decision because I expect money to appear? If yes, do not buy.</li>
+</ol>
 <h2>Potential benefits</h2>
 <p>A short daily routine can help some people feel calmer or more organised, and that can lead to more deliberate financial habits. Those are subjective effects of the routine, not proof that the audio creates money. Details in <a href="/forbidden-china-wealth-benefits">benefits</a>.</p>
 <h2>Concerns and limits</h2>
@@ -250,6 +313,25 @@ ${NOTE}
 <h2>Question 2: are the wealth claims supported?</h2>
 <p>The seller says listening can bring money and opportunities, citing a "science-backed" frequency and a secret origin story. No study, measurement or independent source is named, and no earnings disclaimer was visible on the pages we read. Manifestation practices are popular, but we found no good evidence that a sound produces income. See <a href="/how-does-forbidden-china-wealth-work">how it works</a>.</p>
 <!--CTA-->
+<h2>What we checked, and what we found</h2>
+<table>
+<thead><tr><th>Check</th><th>Result</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Does the seller's site exist and serve the sales pages?</td><td>Yes. The text and video pages loaded on 18 November 2026</td><td>The seller's /tsl and /vsl pages</td></tr>
+<tr><td>Is there a payment processor?</td><td>Order links go to a ClickBank-hosted checkout</td><td>Seller pages</td></tr>
+<tr><td>Is a seller named?</td><td>Only on the affiliate page ("Golden Publishing"); the sales pages show a copyright line</td><td>Seller's affiliate page</td></tr>
+<tr><td>Are there regulator warnings or lawsuits naming the product?</td><td>None found in our searches, which is not proof of a clean record</td><td>Web searches, 18 November 2026</td></tr>
+<tr><td>Independent reviews?</td><td>Only anonymous promotional pages; several returned errors when opened</td><td>See our competitor research</td></tr>
+<tr><td>Did we buy and test it?</td><td>No</td><td>n/a</td></tr>
+</tbody>
+</table>
+<h2>What the refund promise covers in practice</h2>
+<p>The seller promises 365 days. ClickBank's own help pages say that most products carry a 60-day refund period in its order-lookup tool, that the refund option is not shown once that period has passed, and that after that point you must contact the seller using the details on your order page. We do not know how this seller has configured its product, so treat the first 60 days as the smoothest route and the rest as depending on the seller answering your email. Details and sources are on the <a href="/forbidden-china-wealth-price#refund">price and refund page</a>.</p>
+<h2>What would change our assessment</h2>
+<ul>
+<li><strong>Upward:</strong> a named, contactable company; documents supporting the origin story; a published refund process; independent buyer reports of prompt refunds.</li>
+<li><strong>Downward:</strong> credible reports that refunds are refused or ignored, undisclosed recurring charges, or the sales page changing its guarantee after purchase.</li>
+</ul>
 <h2>Points in its favour</h2>
 <ul>
 <li>A long refund window is stated, and the processor is a recognised marketplace with its own buyer support.</li>
@@ -321,6 +403,27 @@ ${NOTE}
 </table>
 <p>A mindset practice and a measurable financial outcome are different things. A routine can change how you feel and what you pay attention to. It does not add money to your account by itself.</p>
 <!--CTA-->
+<h2>What independent research says</h2>
+<p>The seller does not say whether the track uses binaural beats, isochronic tones or something else, so we cannot say which body of research applies. Two bodies of research are relevant to the ideas it uses, and both are modest.</p>
+<table>
+<thead><tr><th>Topic</th><th>What the research found</th><th>What it does not show</th></tr></thead>
+<tbody>
+<tr><td>Brainwave-style audio (binaural beats)</td><td>A meta-analysis of 22 studies (<a href="https://pubmed.ncbi.nlm.nih.gov/30073406/" rel="nofollow noopener" target="_blank">Garcia-Argibay and colleagues, 2019</a>) reported a medium pooled effect (g = 0.45) across memory, attention, anxiety and pain, with effects depending on frequency and exposure. A 2023 review found mixed results for attention and memory</td><td>Nothing about income. The studies are small, and results vary by design</td></tr>
+<tr><td>Manifestation beliefs</td><td>Three studies with 1,023 participants (<a href="https://journals.sagepub.com/doi/full/10.1177/01461672231181162" rel="nofollow noopener" target="_blank">Dixon, Hornsey and Hartley, 2023</a>) found that over a third endorsed manifestation beliefs, and believers felt more control over uncontrollable parts of their lives</td><td>That beliefs cause better financial outcomes</td></tr>
+</tbody>
+</table>
+<p>A fair reading: audio and routine may help some people relax or feel more in control, which is a real but small, personal effect. The leap from there to "money appears" is the part with no support. The FAQ in the sales letter even states that the audio "isn't meditation" and that it works differently from other manifestation audio, which is a comparison it offers no evidence for.</p>
+<h2>Established, plausible and unsupported</h2>
+<table>
+<thead><tr><th>Claim</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>A short daily routine can be calming</td><td>Plausible and widely reported</td></tr>
+<tr><td>Brainwave-style audio can reduce anxiety a little in some studies</td><td>Some evidence; mixed for cognition</td></tr>
+<tr><td>Believing in manifestation can raise your sense of control</td><td>Supported by survey research (association only)</td></tr>
+<tr><td>This specific audio contains alpha, gamma and theta layers</td><td>Seller claim; untested by us</td></tr>
+<tr><td>Listening attracts money, jobs or unexpected payments</td><td>No evidence</td></tr>
+</tbody>
+</table>
 <h2>How to test it fairly</h2>
 <p>If you try it, the 30-day routine is your experiment. Before day one, write down your monthly income, pending invoices or payments, and your stress from 1 to 10. Each day log whether you listened and any money or work event, with its likely ordinary cause. On day 30 count the events you cannot explain another way and compare your stress. If nothing clear changed, ask for a refund while your receipt is fresh. See <a href="/forbidden-china-wealth-price">refund details to check</a>.</p>
 <h2>Cautions</h2>
@@ -379,6 +482,17 @@ ${NOTE}
 <li>Payment is through ClickBank, which has its own buyer support. Your receipt normally explains how to contact it.</li>
 <li>The page does not say whether you keep the bonuses after a refund.</li>
 </ul>
+<h3>Where the 365 days meets ClickBank's 60 days</h3>
+<p>This is the practical detail most pages miss. According to ClickBank's help pages, buyers can request a refund themselves at <a href="https://support.clickbank.com/en/articles/10534995-how-do-i-get-a-refund-for-a-clickbank-product-i-have-purchased" rel="nofollow noopener" target="_blank">CLKBANK.COM</a> using the order number (or the zip code and last four card digits), choosing the refund ticket type and a reason. The seller then has 24 hours to try to resolve it, after which ClickBank processes the refund to the original payment method. It also says most products have a 60-day refund period; once that period has passed the refund option is not displayed and the buyer must contact the seller directly using the details on the order page.</p>
+<table>
+<thead><tr><th>When</th><th>Likely route</th><th>What to keep</th></tr></thead>
+<tbody>
+<tr><td>Days 1 to 60</td><td>Request through the ClickBank order lookup (if the tool shows the option for this product)</td><td>Order number, receipt, screenshot of the guarantee</td></tr>
+<tr><td>Days 61 to 365</td><td>Email the seller using the contact details on your order page and cite the 365-day guarantee. The ClickBank tool may no longer show a refund button</td><td>Your email, the date, any reply</td></tr>
+<tr><td>Seller does not answer</td><td>Contact ClickBank support, then your card issuer</td><td>The full email trail</td></tr>
+</tbody>
+</table>
+<p>We do not know how long ClickBank's tool will accept requests for this specific product, so do not assume the 365-day promise is available through the same one-click route. Deciding at day 30, after your test, keeps you inside the easier window.</p>
 <h2>Before you order, check</h2>
 <ol>
 <li>The price and currency at checkout match what you expect.</li>
@@ -435,6 +549,8 @@ ${NOTE}
 </tbody>
 </table>
 <!--CTA-->
+<h2>What research supports</h2>
+<p>Two findings are relevant here. In a three-study paper (<a href="https://journals.sagepub.com/doi/full/10.1177/01461672231181162" rel="nofollow noopener" target="_blank">Dixon, Hornsey and Hartley, 2023</a>, 1,023 participants) people who endorsed manifestation beliefs reported a greater sense of control over aspects of life that are hard to control. That is a psychological association, not evidence of financial results. Separately, a meta-analysis of 22 studies on brainwave-style audio (<a href="https://pubmed.ncbi.nlm.nih.gov/30073406/" rel="nofollow noopener" target="_blank">Garcia-Argibay and colleagues, 2019</a>) found a medium pooled effect on a mix of outcomes including anxiety, with mixed results for memory and attention. We do not know whether this product uses that technique.</p>
 <h2>Making the routine count</h2>
 <p>If you use any daily practice, pair it with actions that actually move money: tracking spending, following up on invoices, pricing your work, building savings. See <a href="/how-does-forbidden-china-wealth-work">how to test the routine fairly</a>.</p>
 ${CLAIMS}
@@ -482,6 +598,16 @@ ${NOTE}
 <li>Independent forums and review sites, favouring entries with real details and dates.</li>
 <li>The <a href="https://consumer.ftc.gov/" rel="nofollow noopener" target="_blank">FTC consumer site</a>, where US readers can report misleading claims.</li>
 </ul>
+<h2>If something goes wrong</h2>
+<table>
+<thead><tr><th>Problem</th><th>First step</th><th>If that fails</th></tr></thead>
+<tbody>
+<tr><td>You were charged for an add-on you did not want</td><td>Open your receipt, find the order number, and request a refund for that item through ClickBank's order lookup</td><td>Ask your card issuer about the charge</td></tr>
+<tr><td>You cannot find the download</td><td>Check spam and promotions folders for the delivery email, then use the receipt link</td><td>ClickBank support, then the seller</td></tr>
+<tr><td>The seller does not answer a refund email</td><td>Send a short, dated follow-up citing the 365-day guarantee</td><td>ClickBank support ticket, then your card issuer</td></tr>
+<tr><td>You believe a claim was misleading</td><td>Keep screenshots of the page with the date</td><td>Report to the FTC or your national consumer agency</td></tr>
+</tbody>
+</table>
 <h2>Protect yourself</h2>
 <ol>
 <li>Pay only on the official checkout and screenshot the terms.</li>
@@ -529,6 +655,8 @@ ${CLAIMS}
       { q: "How long does the daily ritual take?", a: "About five minutes a day for 30 days, with headphones, per the seller." },
       { q: "Can listening guarantee financial success?", a: "No. No audio program can guarantee income, wealth or business success." },
       { q: "Is it suitable for beginners?", a: "The routine is simple and the seller says no meditation experience is needed. Suitability for your goals is separate: it is unproven for financial results." },
+      { q: "Can I still get a refund after 60 days?", a: "The seller promises 365 days. ClickBank's help pages say most products have a 60-day period in its own refund tool, after which you must email the seller using the details on your order page. See <a href='/forbidden-china-wealth-price#refund'>the refund section</a>." },
+      { q: "Is there any research behind the audio?", a: "The seller names none. Independent research on brainwave-style audio shows small-to-medium effects on anxiety and mixed results for memory and attention; none concerns money. See <a href='/how-does-forbidden-china-wealth-work'>how it works</a>." },
       { q: "Is there a free download, or is it on YouTube or Spotify?", a: "The seller says it is not available there. Unofficial copies can carry malware or be mislabelled, and would not be covered by the refund promise. We do not link to them." },
       { q: "Where can I access the official program?", a: "On the seller's own website, through the link on this site. The seller's domain is forbiddenchinawealth.com, which is different from ours." },
     ],
@@ -567,6 +695,18 @@ ${NOTE}
 <tr><td>Access "gets restricted" by Chinese politicians</td><td>Works as urgency. The product is sold openly online.</td></tr>
 </tbody>
 </table>
+<h2>More claims in the letter, and how they check out</h2>
+<table>
+<thead><tr><th>Statement in the letter</th><th>Can it be checked?</th></tr></thead>
+<tbody>
+<tr><td>Deng Xiaoping "emerged as the real leader by 1978"</td><td>Yes, and it is true as history; but the letter uses it as a bridge to the frequency claim, which is not supported</td></tr>
+<tr><td>The frequency was "banned" in the Mao era</td><td>No source or document is offered</td></tr>
+<tr><td>Hundreds of signals routed to billionaire properties, dozens to private islands, more than a hundred to political residences</td><td>No list, location, record or independent confirmation</td></tr>
+<tr><td>The narrator signed an NDA and his travel records later went missing</td><td>Unfalsifiable: it explains why no proof can be shown</td></tr>
+<tr><td>An audio file beginning with the characters 紫禁财富 ("Forbidden China Wealth")</td><td>The file is not shown or described beyond its name</td></tr>
+</tbody>
+</table>
+<p>Notice the pattern: each element is either true but irrelevant, or unverifiable by design. That is why we rely on the checkable terms (price, refund, claims) and not on the story.</p>
 <h2>Why a story like this is used</h2>
 <p>A secret, a mysterious insider and a closing window are common direct-response devices. They build curiosity without evidence. That does not prove every detail is false, only that none of it can be relied on. Make your decision on the checkable terms: price, refund and what you are comfortable trying.</p>
 <!--CTA-->
@@ -577,6 +717,7 @@ ${CLAIMS}
   /* ------------------------------------------------------------ LEGAL */
   {
     slug: "about",
+    noindex: true,
     title: "About ForbidienChinaWealth.com: Independent Affiliate Publisher",
     description: "Who runs this site, how it is funded, and how it researches Forbidden China Wealth.",
     h1: "About This Site",
@@ -597,6 +738,7 @@ ${CLAIMS}
   },
   {
     slug: "contact",
+    noindex: true,
     title: "Contact ForbidienChinaWealth.com",
     description: "How to contact this site and where to go for orders, downloads and refunds.",
     h1: "Contact",

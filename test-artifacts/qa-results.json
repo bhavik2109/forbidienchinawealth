@@ -1,0 +1,442 @@
+{
+ "checks": [
+  {
+   "check": "320px menu button visible and >=44px",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px menu closed by default (aria-expanded=false)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px menu opens",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px menu links >=44px tall",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "check": "320px menu has no horizontal overflow",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px Escape closes menu and returns focus to button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px outside tap closes menu",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px menu link navigates",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-price"
+  },
+  {
+   "check": "320px browser back returns to previous page",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-review"
+  },
+  {
+   "check": "320px first Tab focuses skip link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px affiliate links present and exact",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "check": "320px affiliate links rel=sponsored",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px inline CTA >=44px high and fits viewport",
+   "pass": true,
+   "detail": "{'x': 36, 'y': 3176.578125, 'width': 248, 'height': 68.3125}"
+  },
+  {
+   "check": "320px FAQ opens on tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px FAQ closes on second tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px sticky CTA hidden on first screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px sticky CTA appears after scrolling",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px sticky CTA <= 90px tall (does not dominate the screen)",
+   "pass": true,
+   "detail": "85.75"
+  },
+  {
+   "check": "320px sticky CTA hidden when footer is visible (never covers footer links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "320px sticky CTA can be dismissed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px menu button visible and >=44px",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px menu closed by default (aria-expanded=false)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px menu opens",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px menu links >=44px tall",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "check": "360px menu has no horizontal overflow",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px Escape closes menu and returns focus to button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px outside tap closes menu",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px menu link navigates",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-price"
+  },
+  {
+   "check": "360px browser back returns to previous page",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-review"
+  },
+  {
+   "check": "360px first Tab focuses skip link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px affiliate links present and exact",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "check": "360px affiliate links rel=sponsored",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px inline CTA >=44px high and fits viewport",
+   "pass": true,
+   "detail": "{'x': 36, 'y': 2992.859375, 'width': 288, 'height': 68.78125}"
+  },
+  {
+   "check": "360px FAQ opens on tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px FAQ closes on second tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px sticky CTA hidden on first screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px sticky CTA appears after scrolling",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px sticky CTA <= 90px tall (does not dominate the screen)",
+   "pass": true,
+   "detail": "69.5625"
+  },
+  {
+   "check": "360px sticky CTA hidden when footer is visible (never covers footer links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "360px sticky CTA can be dismissed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px menu button visible and >=44px",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px menu closed by default (aria-expanded=false)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px menu opens",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px menu links >=44px tall",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "check": "390px menu has no horizontal overflow",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px Escape closes menu and returns focus to button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px outside tap closes menu",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px menu link navigates",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-price"
+  },
+  {
+   "check": "390px browser back returns to previous page",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-review"
+  },
+  {
+   "check": "390px first Tab focuses skip link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px affiliate links present and exact",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "check": "390px affiliate links rel=sponsored",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px inline CTA >=44px high and fits viewport",
+   "pass": true,
+   "detail": "{'x': 36, 'y': 2807.171875, 'width': 318, 'height': 52}"
+  },
+  {
+   "check": "390px FAQ opens on tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px FAQ closes on second tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px sticky CTA hidden on first screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px sticky CTA appears after scrolling",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px sticky CTA <= 90px tall (does not dominate the screen)",
+   "pass": true,
+   "detail": "65"
+  },
+  {
+   "check": "390px sticky CTA hidden when footer is visible (never covers footer links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "390px sticky CTA can be dismissed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px menu button visible and >=44px",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px menu closed by default (aria-expanded=false)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px menu opens",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px menu links >=44px tall",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "check": "430px menu has no horizontal overflow",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px Escape closes menu and returns focus to button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px outside tap closes menu",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px menu link navigates",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-price"
+  },
+  {
+   "check": "430px browser back returns to previous page",
+   "pass": true,
+   "detail": "http://127.0.0.1:8767/forbidden-china-wealth-review"
+  },
+  {
+   "check": "430px first Tab focuses skip link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px affiliate links present and exact",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "check": "430px affiliate links rel=sponsored",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px inline CTA >=44px high and fits viewport",
+   "pass": true,
+   "detail": "{'x': 36, 'y': 2773.046875, 'width': 358, 'height': 52}"
+  },
+  {
+   "check": "430px FAQ opens on tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px FAQ closes on second tap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px sticky CTA hidden on first screen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px sticky CTA appears after scrolling",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px sticky CTA <= 90px tall (does not dominate the screen)",
+   "pass": true,
+   "detail": "65"
+  },
+  {
+   "check": "430px sticky CTA hidden when footer is visible (never covers footer links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "430px sticky CTA can be dismissed",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "perf": {
+  "/": {
+   "lcp_ms": 360,
+   "cls": 0,
+   "fcp_ms": 360,
+   "bytes_by_type_decoded": {
+    "document": 36368,
+    "stylesheet": 26476,
+    "script": 466160,
+    "font": 86224
+   },
+   "requests": 10
+  },
+  "/forbidden-china-wealth-review": {
+   "lcp_ms": 280,
+   "cls": 0,
+   "fcp_ms": 280,
+   "bytes_by_type_decoded": {
+    "document": 70143,
+    "stylesheet": 26476,
+    "font": 86224,
+    "script": 466160
+   },
+   "requests": 10
+  },
+  "/forbidden-china-wealth-price": {
+   "lcp_ms": 424,
+   "cls": 0,
+   "fcp_ms": 424,
+   "bytes_by_type_decoded": {
+    "document": 43782,
+    "stylesheet": 26476,
+    "script": 466160,
+    "font": 86224
+   },
+   "requests": 10
+  }
+ }
+}

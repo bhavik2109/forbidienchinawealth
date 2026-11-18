@@ -25,7 +25,7 @@ Run **2026-11-18** on the production build in `out/`. References: [TECHNICAL-SEO
 | No affiliate parameters on our own domain | Pass |
 | All internal `href="/..."` resolve to an exported page | Pass |
 | Every `<img>` has non-empty alt and an existing src | Pass |
-| Sitemap lists exactly the 17 exported pages, canonical host, no duplicates; robots.txt has the sitemap line | Pass |
+| Sitemap lists exactly the 15 indexable pages (About and Contact are `noindex` while they contain placeholders), canonical host, no duplicates; robots.txt has the sitemap line | Pass |
 | `vercel.json` redirect targets exist | Pass (syntax and targets only) |
 
 Warnings (accepted): hub title is 74 characters (the owner-suggested title); the editorial-policy page contains the words "fake urgency, countdowns" (a statement of what we will not do).

@@ -64,3 +64,19 @@ See [UNRESOLVED-ISSUES.md](UNRESOLVED-ISSUES.md): publisher identity, hosting/DN
 ## 11. Final status
 
 **Ready for review.** Not ready for deployment. Not live. Nothing pushed.
+
+---
+
+## Addendum (same day): vendor-based design, mobile optimisation, content quality
+
+| Pass | What changed | Evidence |
+|---|---|---|
+| Vendor design | Design system rebuilt from measured vendor values (Lora + Inter, cream/white sections, dark gold-glow hero, 6px green CTA, 780px column, 18/22px gutters) | [VENDOR-DESIGN-ANALYSIS.md](VENDOR-DESIGN-ANALYSIS.md), [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md), [VISUAL-QA-REPORT.md](VISUAL-QA-REPORT.md) |
+| Mobile | 44px targets, tables to cards, accessible menu, safe-area sticky CTA that hides at the footer, hero image removed from phones | [MOBILE-AUDIT.md](MOBILE-AUDIT.md), [MOBILE-OPTIMIZATION-PLAN.md](MOBILE-OPTIMIZATION-PLAN.md), [MOBILE-QA-REPORT.md](MOBILE-QA-REPORT.md), [MOBILE-PERFORMANCE-REPORT.md](MOBILE-PERFORMANCE-REPORT.md) |
+| Content | New sections on 9 pages using independent research and the processor's refund documentation; About/Contact set to noindex until placeholders are replaced | [CONTENT-INVENTORY.md](CONTENT-INVENTORY.md), [CONTENT-SOURCE-REGISTER.md](CONTENT-SOURCE-REGISTER.md), [ANTI-THIN-CONTENT-AUDIT.md](ANTI-THIN-CONTENT-AUDIT.md), [KEYWORD-CANNIBALIZATION-REPORT.md](KEYWORD-CANNIBALIZATION-REPORT.md), [CONTENT-IMPROVEMENT-REPORT.md](CONTENT-IMPROVEMENT-REPORT.md) |
+
+Test results after these passes: typecheck pass; build pass (21 static pages); `npm run verify` pass (15 sitemap URLs, 31 affiliate links, all exact and sponsored); mobile audit 0 issues in 144 probes; functional QA 80/80; Lighthouse mobile: accessibility, best practices and SEO 100 on all six pages tested, performance 71-88, LCP 1.0-2.2 s, CLS at most 0.001, **TBT 490-1,540 ms (above the 200 ms proxy target)**.
+
+New `tests/` folder: `mobile_audit.py`, `mobile_qa.py`, `serve_out.py` (needs Python + Playwright; run after `npm run build`). Evidence is in `test-artifacts/`.
+
+Still open: everything in [UNRESOLVED-ISSUES.md](UNRESOLVED-ISSUES.md), plus TBT (framework floor), real-device testing, a human visual review against the vendor pages, and rechecking all seller facts before launch. Not pushed: these changes are committed locally only; the Vercel deployment still shows the previous build until you approve a push.

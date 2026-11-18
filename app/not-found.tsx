@@ -4,11 +4,11 @@ export const metadata: Metadata = { title: "Page not found", robots: { index: fa
 
 export default function NotFound() {
   return (
-    <main id="main" className="narrow py-20 text-center">
-      <p className="font-serif text-6xl font-bold text-gold-deep">404</p>
-      <h1 className="mt-2 text-3xl">We could not find that page</h1>
-      <p className="mt-3 text-muted">It may have moved or never existed. These are the main pages:</p>
-      <ul className="mt-6 space-y-2">
+    <main id="main" className="measure sec text-center">
+      <p style={{fontSize:"4rem",fontWeight:700,color:"var(--color-gold-deep)"}}>404</p>
+      <h1 >We could not find that page</h1>
+      <p >It may have moved or never existed. These are the main pages:</p>
+      <ul style={{listStyle:"none",padding:0}}>
         <li><a href="/forbidden-china-wealth">Forbidden China Wealth overview</a></li>
         <li><a href="/forbidden-china-wealth-review">Review</a></li>
         <li><a href="/is-forbidden-china-wealth-legit">Is it legit?</a></li>

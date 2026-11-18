@@ -2,26 +2,36 @@
 import { useEffect, useState } from "react";
 import { AFFILIATE_URL } from "@/lib/site";
 
+/** Mobile-only bottom CTA. Appears after the first screens, hides while the footer is on screen (never covers
+ *  footer links), respects the iOS safe area, and can be dismissed. */
 export function StickyCta({ source }: { source: string }) {
-  const [show, setShow] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [footerVisible, setFooterVisible] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+
   useEffect(() => {
-    const onScroll = () => setShow(window.scrollY > 700);
+    const onScroll = () => setScrolled(window.scrollY > Math.max(700, window.innerHeight * 0.9));
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const footer = document.querySelector("[data-site-footer]");
+    let io: IntersectionObserver | undefined;
+    if (footer && "IntersectionObserver" in window) {
+      io = new IntersectionObserver(([e]) => setFooterVisible(e.isIntersecting), { threshold: 0 });
+      io.observe(footer);
+    }
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      io?.disconnect();
+    };
   }, []);
-  if (!show || dismissed) return null;
+
+  if (!scrolled || footerVisible || dismissed) return null;
   return (
-    <div
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/95 px-3 py-2 shadow-[0_-6px_20px_rgba(16,24,39,.12)] backdrop-blur md:hidden"
-      role="region"
-      aria-label="Official offer"
-    >
-      <div className="flex items-center gap-2">
-        <p className="min-w-0 flex-1 text-xs leading-snug text-muted">Affiliate link. We may earn a commission at no cost to you.</p>
+    <div className="sticky-cta" role="region" aria-label="Official offer" data-sticky-cta="">
+      <div className="row">
+        <p>Affiliate link. We may earn a commission at no cost to you.</p>
         <a
-          className="btn-cta !min-h-[44px] !px-4 !py-2 text-sm"
+          className="btn-cta sm"
           href={AFFILIATE_URL}
           rel="sponsored noopener"
           target="_blank"
@@ -31,7 +41,7 @@ export function StickyCta({ source }: { source: string }) {
         >
           View offer
         </a>
-        <button type="button" onClick={() => setDismissed(true)} aria-label="Dismiss" className="h-11 w-11 shrink-0 text-2xl leading-none text-muted">
+        <button type="button" className="x" onClick={() => setDismissed(true)} aria-label="Dismiss offer bar">
           &times;
         </button>
       </div>
