@@ -28,7 +28,7 @@ As of **2026-11-18**. Claim-level uncertainty is in [UNVERIFIED-CLAIMS-AND-OPEN-
 | 15 | Multilingual pages | Deliberately not built: funnel is English-only (see [MULTILINGUAL-SEO-STRATEGY.md](MULTILINGUAL-SEO-STRATEGY.md)). |
 | 16 | Main review length: 1,148 words vs 2,500-3,500 target | The target is "where research supports". We have not used the product, so more words would be filler. Left shorter on purpose. |
 | 17 | Supporting informational articles (manifestation explainers) | Not built: not justified by evidence yet (Phase 4 candidates in KEYWORD-RESEARCH.md). |
-| 18 | Old HTML site | Kept untouched in `../forbidienchinawealth` (committed locally, not pushed) as the fallback. It still contains outdated statements; do not publish it without the fixes listed in the Phase 1 audit. |
+| 18 | Old HTML site | **Removed on the owner's instruction (2026-11-18).** Only copy: git bundle `C:\Users\LENOVO\backups\forbidienchinawealth-html-1e64594.bundle` (verified; commit 1e64594). It contained outdated statements and must not be republished unfixed. |
 | 19 | IndexNow/Bing key file | Not created (needs final host). |
 
 ## Risks to watch

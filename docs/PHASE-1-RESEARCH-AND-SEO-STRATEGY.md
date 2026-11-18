@@ -1,6 +1,6 @@
 # Phase 1: Research and SEO Strategy (Forbidden China Wealth bridge site)
 
-Date of research: 2026-11-18. Status: **Phase 1 research complete. Update (later the same day, after the owner authorised autonomous work): the site was rebuilt in Next.js in `../forbidienchinawealth-next` (local commits only; nothing pushed or deployed). Sections 6-8 below reflect the final URL set including the new `/forbidden-china-wealth` product hub. See [FINAL-IMPLEMENTATION-REPORT.md](FINAL-IMPLEMENTATION-REPORT.md).** Supporting files are in this `docs/` folder and are cross-referenced below rather than repeated.
+Date of research: 2026-11-18. Status: **Phase 1 research complete. Update (later the same day, after the owner authorised autonomous work): the site was rebuilt in Next.js in this repository (local commits only; nothing pushed or deployed). Sections 6-8 below reflect the final URL set including the new `/forbidden-china-wealth` product hub. See [FINAL-IMPLEMENTATION-REPORT.md](FINAL-IMPLEMENTATION-REPORT.md).** Supporting files are in this `docs/` folder and are cross-referenced below rather than repeated.
 
 Legend: **Verified** = read on the official page or official documentation on 2026-11-18. **Seller claim** = stated by the seller, not independently checked. **Unverified** = could not be confirmed. **Conflict** = sources disagree. Evidence table: [RESEARCH-SOURCES.md](RESEARCH-SOURCES.md). Open items: [UNVERIFIED-CLAIMS-AND-OPEN-QUESTIONS.md](UNVERIFIED-CLAIMS-AND-OPEN-QUESTIONS.md).
 
@@ -14,7 +14,7 @@ Research method limits (read first):
 
 ## 1. Executive Summary
 
-**Current website status.** An 18-file static HTML site (11 content pages, 6 info pages, 404) exists in `forbidienchinawealth/`, committed locally on `master` (1e64594), **not pushed, not live, not indexed**. Because nothing is indexed, there is **no existing SEO equity to protect**; URL changes cost nothing in rankings today.
+**Current website status.** An 18-file static HTML site (11 content pages, 6 info pages, 404) existed (now removed; backup bundle only, commit 1e64594) and was never pushed, live or indexed. Because nothing is indexed, there is **no existing SEO equity to protect**; URL changes cost nothing in rankings today.
 
 **Product understanding.** Forbidden China Wealth (sold by "Golden Publishing" per the affiliate page; checkout via ClickBank) is a ~5-minute digital audio track marketed as a "Hyper-Attraction Frequency" for attracting money, listened to daily for 30 days, with three bonus guides and a 365-day refund promise. It is a manifestation/self-improvement audio, not an investment product. Details: [PRODUCT-VERIFICATION-REPORT.md](PRODUCT-VERIFICATION-REPORT.md).
 

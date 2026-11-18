@@ -1,4 +1,4 @@
-# forbidienchinawealth-next
+# forbidienchinawealth
 
 Independent affiliate bridge site for **Forbidden China Wealth** (`https://forbidienchinawealth.com`). Next.js 16 static export, React 19, TypeScript, Tailwind CSS 4. The official product site is a different domain (`forbiddenchinawealth.com`); never swap them.
 

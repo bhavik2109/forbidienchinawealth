@@ -53,9 +53,9 @@ See [TECHNICAL-SEO-AUDIT.md](TECHNICAL-SEO-AUDIT.md): typecheck pass; production
 
 ## 9. Files
 
-New repository `forbidienchinawealth-next/` (local git, branch `master`): `app/` (layout, home, 16 page routes, not-found, sitemap, robots, globals.css), `components/` (Chrome, Cta, StickyCta, Analytics, PageView), `lib/` (site, pages, jsonld), `public/images/` (hero.svg, favicon.svg, og-image.png), `scripts/verify.mjs`, `docs/` (this folder), `vercel.json`, `next.config.ts`, `package.json`, config files, `README.md`.
+New repository `forbidienchinawealth/` (local git, branch `master`): `app/` (layout, home, 16 page routes, not-found, sitemap, robots, globals.css), `components/` (Chrome, Cta, StickyCta, Analytics, PageView), `lib/` (site, pages, jsonld), `public/images/` (hero.svg, favicon.svg, og-image.png), `scripts/verify.mjs`, `docs/` (this folder), `vercel.json`, `next.config.ts`, `package.json`, config files, `README.md`.
 
-Existing HTML site `forbidienchinawealth/`: **not modified** in this phase except that my uncommitted `docs/` folder was moved out of it into the Next repo. It remains committed locally (1e64594) as the recoverable fallback.
+The earlier static HTML site was **removed from the workspace on the owner's instruction** (2026-11-18). A verified git bundle of its full history (commit 1e64594) is saved outside the project at `C:\Users\LENOVO\backups\forbidienchinawealth-html-1e64594.bundle`. Restore with `git clone C:\Users\LENOVO\backups\forbidienchinawealth-html-1e64594.bundle restored-html`.
 
 ## 10. Outstanding actions
 

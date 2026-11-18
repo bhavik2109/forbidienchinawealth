@@ -33,9 +33,9 @@ Implemented in `vercel.json` (7 redirects, **not tested on Vercel**): /index.htm
 
 New canonical domain everywhere: `https://forbidienchinawealth.com` (owner-confirmed 2026-11-18). Affiliate destination: `forbiddenchinawealth.com` (different domain, never to be confused).
 
-## Rollback and fallback
+## Rollback
 
-Keep the current HTML site folder untouched as the fallback (owner requirement). Rollback = redeploy the HTML folder; no DNS or redirect state is changed during Phase 1.
+The HTML site folder was later removed on the owner's instruction; the only copy is the git bundle `C:\Users\LENOVO\backups\forbidienchinawealth-html-1e64594.bundle` (restore with `git clone`). Rollback now means restoring from that bundle. No DNS or redirect state was changed.
 
 ## Open items (do not assume)
 
