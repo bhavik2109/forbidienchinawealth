@@ -1,0 +1,23 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/does-forbidden-china-wealth-work", "destination": "/how-does-forbidden-china-wealth-work", "permanent": true },
+    { "source": "/forbidden-china-wealth-how-to-use", "destination": "/how-does-forbidden-china-wealth-work", "permanent": true },
+    { "source": "/forbidden-china-wealth-reviews", "destination": "/forbidden-china-wealth-review", "permanent": true },
+    { "source": "/forbidden-china-wealth-refund", "destination": "/forbidden-china-wealth-price", "permanent": true },
+    { "source": "/forbidden-china-wealth-bonuses", "destination": "/forbidden-china-wealth-price", "permanent": true },
+    { "source": "/forbidden-china-wealth-free-download", "destination": "/forbidden-china-wealth-faq", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    }
+  ]
+}
